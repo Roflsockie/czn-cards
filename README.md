@@ -18,7 +18,7 @@
 
 | Персонаж | Файл | Ссылка для импорта |
 |---|---|---|
-| — | — | скоро |
+| Хару | [cards/Haru_Profile.json](cards/Haru_Profile.json) | https://raw.githubusercontent.com/Roflsockie/czn-cards/main/cards/Haru_Profile.json |
 
 ## Как импортировать
 
