@@ -10,6 +10,7 @@
 **[Roflsockie/urv-char-kit](https://github.com/Roflsockie/urv-char-kit)**
 
 - `urv-ai-prompt.md` — промт генерации карточек
+- `FORMAT-REPLIK.md` — обязательный формат реплик (курсив, блоки мыслей)
 - `KAOMOJI-CHEATSHEET.md` — шпаргалка по каомодзи
 - `data/kaomoji-curated.json` — отобранные каомодзи
 - `data/kaomoji-full.json` — полная база
@@ -19,6 +20,7 @@
 | Персонаж | Файл | Ссылка для импорта |
 |---|---|---|
 | Хару | [cards/Haru_Profile.json](cards/Haru_Profile.json) | https://raw.githubusercontent.com/Roflsockie/czn-cards/main/cards/Haru_Profile.json |
+| Блейзбелл | [cards/Blazebell_Profile.json](cards/Blazebell_Profile.json) | https://raw.githubusercontent.com/Roflsockie/czn-cards/main/cards/Blazebell_Profile.json |
 
 ## Как импортировать
 
@@ -36,4 +38,5 @@
 }
 ```
 
-Внутри: описание, характер, внешность, лор в книге знаний, несколько приветствий, `{{user}}` = Капитан.
+Внутри: описание, характер, внешность, лор в книге знаний, 5 приветствий, `{{user}}` = Капитан.
+В `systemPrompt` есть блок `[Formatting]`: действия *курсивом*, речь через тире, мысли — отдельными блоками кода.
