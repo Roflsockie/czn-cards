@@ -3,6 +3,13 @@
 Карточки персонажей из **Chaos Zero Nightmare** в формате `urv-char` v2 (JSON).
 Сделаны по лору игры, в роли {{user}} — **Капитан**.
 
+## Каталог
+
+Все карточки с аватарками и коротким описанием роли и характера — в одном файле:
+
+**[index.html](index.html)** — открывается прямо в браузере, есть поиск и фильтр по фракции.
+Чтобы добавить новую карточку, достаточно дописать один объект в массив `CZN_CARDS` внизу файла.
+
 ## Промт и кит для генерации
 
 Собираются они вот этим репозиторием — промт для ИИ, шпаргалка по каомодзи и база каомодзи:
@@ -21,6 +28,7 @@
 |---|---|---|
 | Хару | [cards/Haru_Profile.json](cards/Haru_Profile.json) | https://raw.githubusercontent.com/Roflsockie/czn-cards/main/cards/Haru_Profile.json |
 | Блейзбелл | [cards/Blazebell_Profile.json](cards/Blazebell_Profile.json) | https://raw.githubusercontent.com/Roflsockie/czn-cards/main/cards/Blazebell_Profile.json |
+| Рита | [cards/Rita_Profile.json](cards/Rita_Profile.json) | https://raw.githubusercontent.com/Roflsockie/czn-cards/main/cards/Rita_Profile.json |
 
 ## Как импортировать
 
