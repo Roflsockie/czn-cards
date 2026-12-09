@@ -3,41 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Копировать карточку</title>
+<title>Копировать карточку по частям</title>
 <style>
 :root{--bg:#0b0d12;--panel:#141821;--text:#e8ecf5;--muted:#93a0b8;--acc:#4fd1a5}
 *{box-sizing:border-box}body{margin:0;padding:18px;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 h1{font-size:19px;margin:0 0 4px}p{color:var(--muted);font-size:13px;line-height:1.5;margin:0 0 14px}
-label{display:block;margin:0 0 10px;font-size:13px;color:var(--muted)}
-input[type=file]{width:100%;padding:12px;background:var(--panel);color:var(--text);border:1px solid #263043;border-radius:12px;font-size:14px}
+input[type=file]{width:100%;padding:12px;background:var(--panel);color:var(--text);border:1px solid #263043;border-radius:12px;font-size:14px;margin-bottom:8px}
 button{width:100%;padding:16px;margin:8px 0;font-size:16px;font-weight:600;border-radius:12px;border:0;background:var(--acc);color:#06231a}
 button.sec{background:var(--panel);color:var(--text);border:1px solid #263043}
 button:disabled{opacity:.4}
-#info{font-size:13px;color:var(--muted);margin:10px 0}
-#out{height:110px;width:100%;background:#0e131b;color:var(--muted);border:1px solid #263043;border-radius:10px;padding:10px;font:12px/1.4 monospace}
+#info{font-size:14px;color:var(--text);margin:12px 0}
+#info b{color:var(--acc)}
+#out{height:120px;width:100%;background:#0e131b;color:var(--muted);border:1px solid #263043;border-radius:10px;padding:10px;font:12px/1.4 monospace}
+.tip{font-size:12px;color:var(--muted);margin-top:10px}
 </style>
 </head>
 <body>
-<h1>Копировать карточку</h1>
-<p>Выбери JSON-файл карточки. Потом нажми кнопку и вставь текст в чат с Форжем.</p>
-<label>Файл карточки (.json)<input type="file" id="f" accept=".json,application/json,text/plain"></label>
+<h1>Копировать карточку по частям</h1>
+<p>Выбери JSON. Каждая кнопка копирует один кусок с заголовком «ЧАСТЬ 1/6». Вставляй по порядку.</p>
+<input type="file" id="f" accept=".json,application/json,text/plain">
 <div id="info">Файл не выбран</div>
-<button id="all" disabled>Скопировать всё</button>
-<button id="part" class="sec" disabled>Скопировать часть 1</button>
-<textarea id="out" readonly placeholder="Здесь будет текст"></textarea>
+<button id="next" disabled>Скопировать часть 1</button>
+<button id="reset" class="sec" disabled>Начать сначала</button>
+<textarea id="out" readonly placeholder="Здесь видно, что копируется"></textarea>
+<div class="tip">Совет для Форжа: перед первой частью напиши «принимай карточку по частям, отвечай только ОК». После последней — «форк».</div>
 <script>
-var text='',size=1400,idx=0,parts=[];
-var f=document.getElementById('f'),info=document.getElementById('info'),bAll=document.getElementById('all'),bPart=document.getElementById('part'),out=document.getElementById('out');
+var size=700,text='',parts=[],idx=0;
+var f=document.getElementById('f'),info=document.getElementById('info'),next=document.getElementById('next'),reset=document.getElementById('reset'),out=document.getElementById('out');
 f.onchange=function(){var file=f.files[0];if(!file)return;var r=new FileReader();r.onload=function(){text=r.result;build()};r.readAsText(file,'utf-8')};
-function build(){parts=[];for(var i=0;i<text.length;i+=size)parts.push(text.slice(i,i+size));idx=0;
- info.textContent=text.length+' символов, частей: '+parts.length;
- bAll.disabled=false;bPart.disabled=false;out.value=text.slice(0,1400);
- document.getElementById('part').textContent='Скопировать часть 1 из '+parts.length}
-function copy(t){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fail)}else{out.value=t;out.select();document.execCommand('copy');ok()}}
-function ok(){bAll.textContent='Скопировано';setTimeout(function(){bAll.textContent='Скопировать всё'},1200)}
-function fail(){out.value=text;out.select();}
-bAll.onclick=function(){copy(text)};
-bPart.onclick=function(){if(!parts.length)return;copy(parts[idx]);idx=(idx+1)%parts.length;bPart.textContent='Скопировать часть '+(idx+1)+' из '+parts.length};
+function build(){parts=[];for(var i=0;i<text.length;i+=size)parts.push(text.slice(i,i+size));idx=0;refresh();next.disabled=false;reset.disabled=false}
+function payload(i){return 'ЧАСТЬ '+(i+1)+'/'+parts.length+'\n'+parts[i]}
+function refresh(){if(!parts.length)return;next.textContent='Скопировать часть '+(idx+1)+' из '+parts.length;info.innerHTML='Символов: <b>'+text.length+'</b>, частей: <b>'+parts.length+'</b>, дальше: <b>'+(idx+1)+'</b>';out.value=payload(idx)}
+function done(){next.textContent='Всё, больше частей нет';next.disabled=true}
+function copy(t){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(cc,fb)}else{fb()}}
+function cc(){idx++;if(idx>=parts.length){done();info.innerHTML='Все части скопированы. Вставь их в чат по порядку и напиши «форк».';return}refresh()}
+function fb(){out.value=payload(idx);out.select();try{document.execCommand('copy');cc()}catch(e){alert('Не вышло скопировать. Выдели текст в поле вручную.')}}
+next.onclick=function(){if(!parts.length)return;copy(payload(idx))};
+reset.onclick=function(){idx=0;next.disabled=false;refresh()};
 </script>
 </body>
 </html>
