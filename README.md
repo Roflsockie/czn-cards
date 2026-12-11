@@ -18,6 +18,8 @@
 | Хару | [cards/Haru_Profile.json](cards/Haru_Profile.json) | https://raw.githubusercontent.com/Roflsockie/czn-cards/main/cards/Haru_Profile.json |
 | Блейзбелл | [cards/Blazebell_Profile.json](cards/Blazebell_Profile.json) | https://raw.githubusercontent.com/Roflsockie/czn-cards/main/cards/Blazebell_Profile.json |
 | Рита | [cards/Rita_Profile.json](cards/Rita_Profile.json) | https://raw.githubusercontent.com/Roflsockie/czn-cards/main/cards/Rita_Profile.json |
+| Мэй Линь | [cards/Mei_Lin_Profile.json](cards/Mei_Lin_Profile.json) | https://raw.githubusercontent.com/Roflsockie/czn-cards/main/cards/Mei_Lin_Profile.json |
+| Халипе | [cards/Khalipe_Profile.json](cards/Khalipe_Profile.json) | https://raw.githubusercontent.com/Roflsockie/czn-cards/main/cards/Khalipe_Profile.json |
 
 ## Как импортировать
 
