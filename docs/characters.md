@@ -4,7 +4,7 @@
 Дата сверки: 10 декабря 2026.
 
 Всего персонажей на сайте: **42** (41 боевой + 1 невыпущенная).
-Карточки в папке `cards/`: **12** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
+Карточки в папке `cards/`: **13** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
 Редкость: ★★★★★ = 5 звёзд, ★★★★ = 4 звезды.
 
 ## Таблица
@@ -18,7 +18,7 @@
 | Adelheid | Terrascion | Vanguard | ★★★★★ | ✅ |
 | Amir | Terrascion | Vanguard | ★★★★ | ✅ |
 | Tenebria | Terrascion | Psionic | ★★★★★ | ✅ |
-| Tressa | Terrascion | Psionic | ★★★★ | |
+| Tressa | Terrascion | Psionic | ★★★★ | ✅ |
 | Mika | Terrascion | Controller | ★★★★ | |
 | Rei | Terrascion | Controller | ★★★★ | |
 | Nia | Terrascion | Controller | ★★★★ | |
@@ -64,7 +64,7 @@
 - Adelheid — Vanguard, ★★★★★ ✅
 - Amir — Vanguard, ★★★★ ✅
 - Tenebria — Psionic, ★★★★★ ✅
-- Tressa — Psionic, ★★★★
+- Tressa — Psionic, ★★★★ ✅
 - Mika — Controller, ★★★★
 - Rei — Controller, ★★★★
 - Nia — Controller, ★★★★
