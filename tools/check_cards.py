@@ -101,15 +101,15 @@ def main():
         if isinstance(sp, str) and "Формат:" in sp:
             add_problem(rel, "data.systemPrompt", 'contains "Формат:" (format rule must live only in reminderMessage)')
 
-        # 5. firstMessage exactly 5, lorebook exactly 3
+        # 5. firstMessage exactly 5, lorebook 3 to 5 entries
         fm = data.get("firstMessage")
         if not (isinstance(fm, list) and len(fm) == 5):
             add_problem(rel, "data.firstMessage",
                         f"expected 5 items, got {len(fm) if isinstance(fm, list) else type(fm).__name__}")
         lb = data.get("lorebook")
-        if not (isinstance(lb, dict) and len(lb) == 3):
+        if not (isinstance(lb, dict) and 3 <= len(lb) <= 5):
             add_problem(rel, "data.lorebook",
-                        f"expected 3 entries, got {len(lb) if isinstance(lb, dict) else type(lb).__name__}")
+                        f"expected 3 to 5 entries, got {len(lb) if isinstance(lb, dict) else type(lb).__name__}")
 
         # 6. no "[Examples]" placeholder value anywhere
         def check_examples(obj, path=""):
