@@ -4,7 +4,7 @@
 Дата сверки: 10 декабря 2026.
 
 Всего персонажей на сайте: **42** (41 боевой + 1 невыпущенная).
-Карточки в папке `cards/`: **23** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei, Nia, Renoa, Sereniel, Heidemarie, Hilde, Maribell, Beryl, Lucas). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
+Карточки в папке `cards/`: **24** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei, Nia, Renoa, Sereniel, Heidemarie, Hilde, Maribell, Beryl, Lucas, Anika). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
 Редкость: ★★★★★ = 5 звёзд, ★★★★ = 4 звезды.
 
 ## Таблица
@@ -30,7 +30,7 @@
 | Maribell | Ironrain | Vanguard | ★★★★ | ✅ |
 | Beryl | Ironrain | Ranger | ★★★★ | ✅ |
 | Lucas | Ironrain | Hunter | ★★★★ | ✅ |
-| Anika | Ironrain | Striker | ★★★★ | |
+| Anika | Ironrain | Striker | ★★★★ | ✅ |
 | Khalipe | Stella Familia | Vanguard | ★★★★★ | ✅ |
 | Magna | Stella Familia | Vanguard | ★★★★★ | |
 | Arabella | Stella Familia | Striker | ★★★★★ | |
@@ -78,7 +78,7 @@
 - Maribell — Vanguard, ★★★★ ✅
 - Beryl — Ranger, ★★★★ ✅
 - Lucas — Hunter, ★★★★ ✅
-- Anika — Striker, ★★★★
+- Anika — Striker, ★★★★ ✅
 
 ### Stella Familia — 6
 - Khalipe — Vanguard, ★★★★★ ✅
