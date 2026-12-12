@@ -48,3 +48,9 @@
 
 Промт, шпаргалка по каомодзи и база лежат в [Roflsockie/urv-char-kit](https://github.com/Roflsockie/urv-char-kit).
 Готовые карточки — в `cards/`, каталог — `index.html`, живая страница — https://roflsockie.github.io/czn-cards/
+
+## Источник и проверка
+
+- Единственный источник: Game8, список `archives/560158`, карточка персонажа `archives/<id>`.
+- Пример расхождения: Blazebell. czn.gg — Race: Human; Game8 — Faction Sileyma, Race Sileyma, Birthday September 12th, Gift Flame. Верным считаем Game8.
+- Читать страницу скиллом `project-cloud-browser`; отчёт по каждому персонажу должен содержать URL страницы Game8, с которой взяты поля.
