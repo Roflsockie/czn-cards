@@ -4,7 +4,7 @@
 Дата сверки: 10 декабря 2026.
 
 Всего персонажей на сайте: **42** (41 боевой + 1 невыпущенная).
-Карточки в папке `cards/`: **31** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei, Nia, Renoa, Sereniel, Heidemarie, Hilde, Maribell, Beryl, Lucas, Anika, Magna, Arabella, Hugo, Selena, Chizuru, Narja, Cassius). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
+Карточки в папке `cards/`: **34** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei, Nia, Renoa, Sereniel, Heidemarie, Hilde, Maribell, Beryl, Lucas, Anika, Magna, Arabella, Hugo, Selena, Chizuru, Narja, Cassius, Orlea, Diana, Rossweisse). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
 Редкость: ★★★★★ = 5 звёзд, ★★★★ = 4 звезды.
 
 ## Таблица
@@ -41,9 +41,9 @@
 | Narja | Peltion | Controller | ★★★★★ | ✅ |
 | Cassius | Peltion | Controller | ★★★★ | ✅ |
 | Euphina | Peltion | не указан (TBD) | не указана (не выпущена) | |
-| Orlea | The Holy Crusaders | Controller | ★★★★★ | |
-| Diana | The Holy Crusaders | Hunter | ★★★★★ | |
-| Rossweisse | Wanderer | Striker | ★★★★★ | |
+| Orlea | The Holy Crusaders | Controller | ★★★★★ | ✅ |
+| Diana | The Holy Crusaders | Hunter | ★★★★★ | ✅ |
+| Rossweisse | Wanderer | Striker | ★★★★★ | ✅ |
 | Rin | Wanderer | Striker | ★★★★★ | |
 | Nine | Wanderer | Vanguard | ★★★★★ | |
 | Olga | Wanderer | Psionic | ★★★★★ | |
@@ -95,11 +95,11 @@
 - Euphina — класс TBD, не выпущена
 
 ### The Holy Crusaders — 2
-- Orlea — Controller, ★★★★★
-- Diana — Hunter, ★★★★★
+- Orlea — Controller, ★★★★★ ✅
+- Diana — Hunter, ★★★★★ ✅
 
 ### Wanderer — 8
-- Rossweisse — Striker, ★★★★★
+- Rossweisse — Striker, ★★★★★ ✅
 - Rin — Striker, ★★★★★
 - Nine — Vanguard, ★★★★★
 - Olga — Psionic, ★★★★★
