@@ -4,7 +4,7 @@
 Дата сверки: 10 декабря 2026.
 
 Всего персонажей на сайте: **42** (41 боевой + 1 невыпущенная).
-Карточки в папке `cards/`: **14** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
+Карточки в папке `cards/`: **15** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
 Редкость: ★★★★★ = 5 звёзд, ★★★★ = 4 звезды.
 
 ## Таблица
@@ -20,7 +20,7 @@
 | Tenebria | Terrascion | Psionic | ★★★★★ | ✅ |
 | Tressa | Terrascion | Psionic | ★★★★ | ✅ |
 | Mika | Terrascion | Controller | ★★★★ | ✅ |
-| Rei | Terrascion | Controller | ★★★★ | |
+| Rei | Terrascion | Controller | ★★★★ | ✅ |
 | Nia | Terrascion | Controller | ★★★★ | |
 | Renoa | Terrascion | Hunter | ★★★★★ | |
 | Sereniel | Terrascion | Hunter | ★★★★★ | |
@@ -66,7 +66,7 @@
 - Tenebria — Psionic, ★★★★★ ✅
 - Tressa — Psionic, ★★★★ ✅
 - Mika — Controller, ★★★★ ✅
-- Rei — Controller, ★★★★
+- Rei — Controller, ★★★★ ✅
 - Nia — Controller, ★★★★
 - Renoa — Hunter, ★★★★★
 - Sereniel — Hunter, ★★★★★
