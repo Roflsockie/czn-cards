@@ -4,7 +4,7 @@
 Дата сверки: 10 декабря 2026.
 
 Всего персонажей на сайте: **42** (41 боевой + 1 невыпущенная).
-Карточки в папке `cards/`: **25** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei, Nia, Renoa, Sereniel, Heidemarie, Hilde, Maribell, Beryl, Lucas, Anika, Magna). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
+Карточки в папке `cards/`: **26** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei, Nia, Renoa, Sereniel, Heidemarie, Hilde, Maribell, Beryl, Lucas, Anika, Magna, Arabella). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
 Редкость: ★★★★★ = 5 звёзд, ★★★★ = 4 звезды.
 
 ## Таблица
@@ -33,7 +33,7 @@
 | Anika | Ironrain | Striker | ★★★★ | ✅ |
 | Khalipe | Stella Familia | Vanguard | ★★★★★ | ✅ |
 | Magna | Stella Familia | Vanguard | ★★★★★ | ✅ |
-| Arabella | Stella Familia | Striker | ★★★★★ | |
+| Arabella | Stella Familia | Striker | ★★★★★ | ✅ |
 | Veronica | Stella Familia | Ranger | ★★★★★ | ✅ |
 | Hugo | Stella Familia | Ranger | ★★★★★ | |
 | Selena | Stella Familia | Ranger | ★★★★ | |
@@ -83,7 +83,7 @@
 ### Stella Familia — 6
 - Khalipe — Vanguard, ★★★★★ ✅
 - Magna — Vanguard, ★★★★★ ✅
-- Arabella — Striker, ★★★★★
+- Arabella — Striker, ★★★★★ ✅
 - Veronica — Ranger, ★★★★★ ✅
 - Hugo — Ranger, ★★★★★
 - Selena — Ranger, ★★★★
