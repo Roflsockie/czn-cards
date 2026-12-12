@@ -43,6 +43,9 @@
   }
   .chip:hover{color:var(--text);border-color:#3a465c}
   .chip.on{background:rgba(127,178,255,.16);border-color:var(--accent);color:#dce9ff}
+  .filters{display:flex;flex-direction:column;gap:8px;margin:0 0 18px}
+  .filter-group{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .filter-label{font-size:11px;color:#6e7c93;min-width:84px;text-transform:uppercase;letter-spacing:.08em}
   .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
   .card{
     background:linear-gradient(180deg,var(--panel) 0%,var(--panel-2) 100%);
@@ -93,9 +96,10 @@
 
   <div class="toolbar">
     <input id="q" type="search" placeholder="Поиск по имени, роли, характеру…" aria-label="Поиск">
-    <div id="filters" style="display:flex;gap:8px;flex-wrap:wrap"></div>
     <a class="btn" href="cards.zip" download style="margin-left:auto">Скачать архив</a>
   </div>
+
+  <div id="filters" class="filters"></div>
 
   <div id="grid" class="grid"></div>
   <div id="empty" class="empty" hidden>Никого не нашла. Попробуй другое слово.</div>
@@ -150,7 +154,7 @@ const CZN_CARDS = [
     rarity: 5,
     type: "Контроллер",
     attribute: "Justice",
-    faction: "Дом Фрейя",
+    faction: "Sileyma",
     race: "Силейма",
     birthday: "12 сентября",
     role: "Глава дома Фрейя, старшая сестра по праву силы. Синее пламя лечит своих и связывает чужих.",
@@ -292,7 +296,7 @@ const CZN_CARDS = [
     avatar: "https://cdn.czndecksmeta.com/face/character/face_character_1055.webp",
     file: "Adelheid_Profile.json",
     rarity: 5,
-    type: "Вангард",
+    type: "Авангард",
     attribute: "Void",
     faction: "Terrascion",
     race: "Человек",
@@ -310,7 +314,7 @@ const CZN_CARDS = [
     avatar: "https://cdn.czndecksmeta.com/face/character/face_character_1017.webp",
     file: "Amir_Profile.json",
     rarity: 4,
-    type: "Вангард",
+    type: "Авангард",
     attribute: "Order",
     faction: "Terrascion",
     race: "Человек",
@@ -544,7 +548,7 @@ const CZN_CARDS = [
     avatar: "https://cdn.czndecksmeta.com/face/character/face_character_1012.webp",
     file: "Anika_Profile.json",
     rarity: 4,
-    type: "Ударник",
+    type: "Страйкер",
     attribute: "Order",
     faction: "Ironrain",
     race: "Человек",
@@ -580,7 +584,7 @@ const CZN_CARDS = [
     avatar: "https://cdn.czndecksmeta.com/face/character/face_character_30115.webp",
     file: "Arabella_Profile.json",
     rarity: 5,
-    type: "Ударник",
+    type: "Страйкер",
     attribute: "Instinct",
     faction: "Stella Familia",
     race: "Стелла Фамилиа",
@@ -598,7 +602,7 @@ const CZN_CARDS = [
     avatar: "https://cdn.czndecksmeta.com/face/character/face_character_1043.webp",
     file: "Hugo_Profile.json",
     rarity: 5,
-    type: "Стрелок",
+    type: "Рейнджер",
     attribute: "Order",
     faction: "Stella Familia",
     race: "Azure",
@@ -852,7 +856,7 @@ const CZN_CARDS = [
     rarity: 5,
     type: "Охотник",
     attribute: "Justice",
-    faction: "Xera Empire",
+    faction: "",
     race: "Человек",
     birthday: "2 декабря",
     role: "Молодая дворянка Империи, игривая с Капитаном.",
@@ -867,21 +871,42 @@ const grid = document.getElementById("grid");
 const q = document.getElementById("q");
 const filters = document.getElementById("filters");
 const empty = document.getElementById("empty");
-let activeFaction = "Все";
-
-function factions(){
-  const set = ["Все"];
-  CZN_CARDS.forEach(c => { if(!set.includes(c.faction)) set.push(c.faction); });
-  return set;
+const FACTION_NONE = "Без фракции";
+const active = { faction: "Все", type: "Все", attribute: "Все", rarity: "Все" };
+const GROUPS = [
+  { key: "faction", label: "Фракция", value: c => c.faction || FACTION_NONE },
+  { key: "type", label: "Класс", value: c => c.type },
+  { key: "attribute", label: "Тип урона", value: c => c.attribute },
+  { key: "rarity", label: "Редкость", value: c => c.rarity + "★" }
+];
+function groupValues(g){
+  const seen = {};
+  const out = [];
+  CZN_CARDS.forEach(c => {
+    const v = g.value(c);
+    if(v && !seen[v]) { seen[v] = true; out.push({ v: v, n: 0 }); }
+  });
+  out.forEach(o => { o.n = CZN_CARDS.filter(c => g.value(c) === o.v).length; });
+  out.sort((a, b) => b.n - a.n);
+  return ["Все"].concat(out.map(o => o.v));
 }
 function renderFilters(){
   filters.innerHTML = "";
-  factions().forEach(f => {
-    const b = document.createElement("button");
-    b.className = "chip" + (f === activeFaction ? " on" : "");
-    b.textContent = f;
-    b.onclick = () => { activeFaction = f; renderFilters(); render(); };
-    filters.appendChild(b);
+  GROUPS.forEach(g => {
+    const row = document.createElement("div");
+    row.className = "filter-group";
+    const lab = document.createElement("span");
+    lab.className = "filter-label";
+    lab.textContent = g.label;
+    row.appendChild(lab);
+    groupValues(g).forEach(v => {
+      const b = document.createElement("button");
+      b.className = "chip" + (v === active[g.key] ? " on" : "");
+      b.textContent = v;
+      b.onclick = () => { active[g.key] = v; renderFilters(); render(); };
+      row.appendChild(b);
+    });
+    filters.appendChild(row);
   });
 }
 function esc(s){
@@ -890,7 +915,10 @@ function esc(s){
 function render(){
   const term = q.value.trim().toLowerCase();
   const list = CZN_CARDS.filter(c => {
-    if(activeFaction !== "Все" && c.faction !== activeFaction) return false;
+    if(active.faction !== "Все" && (c.faction || FACTION_NONE) !== active.faction) return false;
+    if(active.type !== "Все" && c.type !== active.type) return false;
+    if(active.attribute !== "Все" && c.attribute !== active.attribute) return false;
+    if(active.rarity !== "Все" && (c.rarity + "★") !== active.rarity) return false;
     if(!term) return true;
     return [c.name, c.nameEn, c.role, c.personality, c.type, c.attribute, c.faction, c.race].concat(c.tags)
       .join(" ").toLowerCase().includes(term);
