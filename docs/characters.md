@@ -4,7 +4,7 @@
 Дата сверки: 10 декабря 2026.
 
 Всего персонажей на сайте: **42** (41 боевой + 1 невыпущенная).
-Карточки в папке `cards/`: **27** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei, Nia, Renoa, Sereniel, Heidemarie, Hilde, Maribell, Beryl, Lucas, Anika, Magna, Arabella, Hugo). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
+Карточки в папке `cards/`: **28** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei, Nia, Renoa, Sereniel, Heidemarie, Hilde, Maribell, Beryl, Lucas, Anika, Magna, Arabella, Hugo, Selena). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
 Редкость: ★★★★★ = 5 звёзд, ★★★★ = 4 звезды.
 
 ## Таблица
@@ -36,7 +36,7 @@
 | Arabella | Stella Familia | Striker | ★★★★★ | ✅ |
 | Veronica | Stella Familia | Ranger | ★★★★★ | ✅ |
 | Hugo | Stella Familia | Ranger | ★★★★★ | ✅ |
-| Selena | Stella Familia | Ranger | ★★★★ | |
+| Selena | Stella Familia | Ranger | ★★★★ | ✅ |
 | Chizuru | Peltion | Psionic | ★★★★★ | |
 | Narja | Peltion | Controller | ★★★★★ | |
 | Cassius | Peltion | Controller | ★★★★ | |
@@ -86,7 +86,7 @@
 - Arabella — Striker, ★★★★★ ✅
 - Veronica — Ranger, ★★★★★ ✅
 - Hugo — Ranger, ★★★★★ ✅
-- Selena — Ranger, ★★★★
+- Selena — Ranger, ★★★★ ✅
 
 ### Peltion — 4
 - Chizuru — Psionic, ★★★★★
