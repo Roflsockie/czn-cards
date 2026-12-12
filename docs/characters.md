@@ -12,7 +12,7 @@
 | Имя | Фракция | Класс | Редкость | Есть карточка |
 |---|---|---|---|---|
 | Haru | Terrascion | Striker | ★★★★★ | ✅ |
-| Mei Lin | Terrascion | Striker | ★★★★★ | |
+| Mei Lin | Terrascion | Striker | ★★★★★ | ✅ |
 | Yuki | Terrascion | Striker | ★★★★★ | ✅ |
 | Owen | Terrascion | Striker | ★★★★ | ✅ |
 | Adelheid | Terrascion | Vanguard | ★★★★★ | |
@@ -25,16 +25,16 @@
 | Renoa | Terrascion | Hunter | ★★★★★ | |
 | Sereniel | Terrascion | Hunter | ★★★★★ | |
 | Heidemarie | Terrascion | Ranger | ★★★★★ | |
-| Luke | Ironrain | Hunter | ★★★★★ | |
+| Luke | Ironrain | Hunter | ★★★★★ | ✅ |
 | Hilde | Ironrain | Ranger | ★★★★★ | |
 | Maribell | Ironrain | Vanguard | ★★★★ | |
 | Beryl | Ironrain | Ranger | ★★★★ | |
 | Lucas | Ironrain | Hunter | ★★★★ | |
 | Anika | Ironrain | Striker | ★★★★ | |
-| Khalipe | Stella Familia | Vanguard | ★★★★★ | |
+| Khalipe | Stella Familia | Vanguard | ★★★★★ | ✅ |
 | Magna | Stella Familia | Vanguard | ★★★★★ | |
 | Arabella | Stella Familia | Striker | ★★★★★ | |
-| Veronica | Stella Familia | Ranger | ★★★★★ | |
+| Veronica | Stella Familia | Ranger | ★★★★★ | ✅ |
 | Hugo | Stella Familia | Ranger | ★★★★★ | |
 | Selena | Stella Familia | Ranger | ★★★★ | |
 | Chizuru | Peltion | Psionic | ★★★★★ | |
@@ -58,7 +58,7 @@
 
 ### Terrascion — 14
 - Haru — Striker, ★★★★★ ✅
-- Mei Lin — Striker, ★★★★★
+- Mei Lin — Striker, ★★★★★ ✅
 - Yuki — Striker, ★★★★★ ✅
 - Owen — Striker, ★★★★ ✅
 - Adelheid — Vanguard, ★★★★★
@@ -73,7 +73,7 @@
 - Heidemarie — Ranger, ★★★★★
 
 ### Ironrain — 6
-- Luke — Hunter, ★★★★★
+- Luke — Hunter, ★★★★★ ✅
 - Hilde — Ranger, ★★★★★
 - Maribell — Vanguard, ★★★★
 - Beryl — Ranger, ★★★★
@@ -81,10 +81,10 @@
 - Anika — Striker, ★★★★
 
 ### Stella Familia — 6
-- Khalipe — Vanguard, ★★★★★
+- Khalipe — Vanguard, ★★★★★ ✅
 - Magna — Vanguard, ★★★★★
 - Arabella — Striker, ★★★★★
-- Veronica — Ranger, ★★★★★
+- Veronica — Ranger, ★★★★★ ✅
 - Hugo — Ranger, ★★★★★
 - Selena — Ranger, ★★★★
 

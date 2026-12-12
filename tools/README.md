@@ -1,0 +1,1 @@
+Only `tools/avatars_faces.json` may be used as the source of avatar links: its keys are character names and its values are full CDN URLs. The files `tools/avatars.json` and `tools/avatars_ok.json` are old copies kept for reference only and must not be used.
