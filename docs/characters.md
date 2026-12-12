@@ -4,7 +4,7 @@
 Дата сверки: 10 декабря 2026.
 
 Всего персонажей на сайте: **42** (41 боевой + 1 невыпущенная).
-Карточки в папке `cards/`: **34** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei, Nia, Renoa, Sereniel, Heidemarie, Hilde, Maribell, Beryl, Lucas, Anika, Magna, Arabella, Hugo, Selena, Chizuru, Narja, Cassius, Orlea, Diana, Rossweisse). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
+Карточки в папке `cards/`: **37** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei, Nia, Renoa, Sereniel, Heidemarie, Hilde, Maribell, Beryl, Lucas, Anika, Magna, Arabella, Hugo, Selena, Chizuru, Narja, Cassius, Orlea, Diana, Rossweisse, Rin, Nine, Olga). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
 Редкость: ★★★★★ = 5 звёзд, ★★★★ = 4 звезды.
 
 ## Таблица
@@ -44,9 +44,9 @@
 | Orlea | The Holy Crusaders | Controller | ★★★★★ | ✅ |
 | Diana | The Holy Crusaders | Hunter | ★★★★★ | ✅ |
 | Rossweisse | Wanderer | Striker | ★★★★★ | ✅ |
-| Rin | Wanderer | Striker | ★★★★★ | |
-| Nine | Wanderer | Vanguard | ★★★★★ | |
-| Olga | Wanderer | Psionic | ★★★★★ | |
+| Rin | Wanderer | Striker | ★★★★★ | ✅ |
+| Nine | Wanderer | Vanguard | ★★★★★ | ✅ |
+| Olga | Wanderer | Psionic | ★★★★★ | ✅ |
 | Kayron | Wanderer | Psionic | ★★★★★ | |
 | Rita | Wanderer | Psionic | ★★★★★ | ✅ |
 | Fei | Wanderer | Ranger | ★★★★★ | |
@@ -100,9 +100,9 @@
 
 ### Wanderer — 8
 - Rossweisse — Striker, ★★★★★ ✅
-- Rin — Striker, ★★★★★
-- Nine — Vanguard, ★★★★★
-- Olga — Psionic, ★★★★★
+- Rin — Striker, ★★★★★ ✅
+- Nine — Vanguard, ★★★★★ ✅
+- Olga — Psionic, ★★★★★ ✅
 - Kayron — Psionic, ★★★★★
 - Rita — Psionic, ★★★★★ ✅
 - Fei — Ranger, ★★★★★
