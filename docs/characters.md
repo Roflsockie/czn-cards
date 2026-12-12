@@ -4,7 +4,7 @@
 Дата сверки: 10 декабря 2026.
 
 Всего персонажей на сайте: **42** (41 боевой + 1 невыпущенная).
-Карточки в папке `cards/`: **37** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei, Nia, Renoa, Sereniel, Heidemarie, Hilde, Maribell, Beryl, Lucas, Anika, Magna, Arabella, Hugo, Selena, Chizuru, Narja, Cassius, Orlea, Diana, Rossweisse, Rin, Nine, Olga). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
+Карточки в папке `cards/`: **41** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen, Adelheid, Amir, Tenebria, Tressa, Mika, Rei, Nia, Renoa, Sereniel, Heidemarie, Hilde, Maribell, Beryl, Lucas, Anika, Magna, Arabella, Hugo, Selena, Chizuru, Narja, Cassius, Orlea, Diana, Rossweisse, Rin, Nine, Olga, Kayron, Fei, Tiphera, Dahlia). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
 Редкость: ★★★★★ = 5 звёзд, ★★★★ = 4 звезды.
 
 ## Таблица
@@ -47,12 +47,12 @@
 | Rin | Wanderer | Striker | ★★★★★ | ✅ |
 | Nine | Wanderer | Vanguard | ★★★★★ | ✅ |
 | Olga | Wanderer | Psionic | ★★★★★ | ✅ |
-| Kayron | Wanderer | Psionic | ★★★★★ | |
+| Kayron | Wanderer | Psionic | ★★★★★ | ✅ |
 | Rita | Wanderer | Psionic | ★★★★★ | ✅ |
-| Fei | Wanderer | Ranger | ★★★★★ | |
-| Tiphera | Wanderer | Controller | ★★★★★ | |
+| Fei | Wanderer | Ranger | ★★★★★ | ✅ |
+| Tiphera | Wanderer | Controller | ★★★★★ | ✅ |
 | Blazebell | Sileyma (глава дома Фрейя) | Controller | ★★★★★ | ✅ |
-| Dahlia | Xera Empire | Hunter | ★★★★★ | |
+| Dahlia | Xera Empire | Hunter | ★★★★★ | ✅ |
 
 ## По фракциям
 
@@ -103,16 +103,16 @@
 - Rin — Striker, ★★★★★ ✅
 - Nine — Vanguard, ★★★★★ ✅
 - Olga — Psionic, ★★★★★ ✅
-- Kayron — Psionic, ★★★★★
+- Kayron — Psionic, ★★★★★ ✅
 - Rita — Psionic, ★★★★★ ✅
-- Fei — Ranger, ★★★★★
-- Tiphera — Controller, ★★★★★
+- Fei — Ranger, ★★★★★ ✅
+- Tiphera — Controller, ★★★★★ ✅
 
 ### Sileyma — 1
 - Blazebell — Controller, ★★★★★ ✅
 
 ### Xera Empire — 1
-- Dahlia — Hunter, ★★★★★
+- Dahlia — Hunter, ★★★★★ ✅
 
 ## Что добавить в каталог index.html
 
