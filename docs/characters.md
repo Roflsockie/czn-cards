@@ -4,7 +4,7 @@
 Дата сверки: 10 декабря 2026.
 
 Всего персонажей на сайте: **42** (41 боевой + 1 невыпущенная).
-Карточки в папке `cards/`: **8** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
+Карточки в папке `cards/`: **9** (Haru, Blazebell, Rita, Luke, Veronica, Mei Lin, Khalipe, Yuki, Owen). Служебные `Quill_Tool.json` и `Forge_Tool.json` в счёт не идут.
 Редкость: ★★★★★ = 5 звёзд, ★★★★ = 4 звезды.
 
 ## Таблица
@@ -14,7 +14,7 @@
 | Haru | Terrascion | Striker | ★★★★★ | ✅ |
 | Mei Lin | Terrascion | Striker | ★★★★★ | |
 | Yuki | Terrascion | Striker | ★★★★★ | ✅ |
-| Owen | Terrascion | Striker | ★★★★ | |
+| Owen | Terrascion | Striker | ★★★★ | ✅ |
 | Adelheid | Terrascion | Vanguard | ★★★★★ | |
 | Amir | Terrascion | Vanguard | ★★★★ | |
 | Tenebria | Terrascion | Psionic | ★★★★★ | |
@@ -60,7 +60,7 @@
 - Haru — Striker, ★★★★★ ✅
 - Mei Lin — Striker, ★★★★★
 - Yuki — Striker, ★★★★★ ✅
-- Owen — Striker, ★★★★
+- Owen — Striker, ★★★★ ✅
 - Adelheid — Vanguard, ★★★★★
 - Amir — Vanguard, ★★★★
 - Tenebria — Psionic, ★★★★★
