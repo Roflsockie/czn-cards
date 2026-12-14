@@ -1,57 +1,55 @@
 # Источники данных для карточек CZN
 
-Правило: один источник не годится для всего. Для каждого поля — свой сайт.
+Правило: один вопрос — один сайт. Не читать всё подряд: открывать только тот раздел, который нужен для поля.
 
-## 1. Характер и сцены — TV Tropes
+## 1. Лор персонажа — Miraheze, страница персонажа
 
-- Адрес: https://tvtropes.org/pmwiki/pmwiki.php/Characters/ChaosZeroNightmare
-- Оттуда: характер, странности, Trauma Code, травмы, отношение к Капитану (Protos), манеры.
-- Это основа для `profile.personality`, `profile.scenario`, `systemPrompt` и приветствий.
-- Проверять: не у каждого персонажа есть запись. У Kayron записи нет, только навигация.
+- Адрес: https://czn.miraheze.org/wiki/<Имя>, например `https://czn.miraheze.org/wiki/Kayron`
+- Запасной: TV Tropes `https://tvtropes.org/pmwiki/pmwiki.php/Characters/ChaosZeroNightmare`, только если у персонажа есть своя запись (у Kayron её нет).
+- Оттуда: характер, манера речи, бытовые сцены. Разделы страницы: Town Visits, Counseling, Voice, Game Description.
+- Идёт в: `description`, `firstMessage`, `systemPrompt`, лорбук про характер.
+- Не брать отсюда: статы и умения (это раздел 2).
 
-## 2. Био, сейю, подарки, реплики — Miraheze
-
-- Адрес: https://czn.miraheze.org/wiki/<Имя>, например https://czn.miraheze.org/wiki/Kayron
-- Живой вики: 563 статьи, правки до июня 2026. Второй источник после NamuWiki и замена ей, когда страницы нет.
-- Оттуда: раса, фракция, день рождения, подарок, все сейю (JP, KR, CN), разделы Town Visits, Counseling, Voice, Ego Manifestation.
-- Это готовый лор для лорбука: визиты в город и консультации дают бытовые сцены и детали характера.
-
-## 3. Био и факты — NamuWiki
-
-- Адрес: https://namu.wiki/w/<имя>(카오스 제로 나이트메어) — корейский оригинал.
-- Английское зеркало en.namu.wiki часто отдаёт «문서를 찾을 수 없습니다», тогда читать корейскую страницу.
-- Не у каждого персонажа есть страница: у Kayron нет. Тогда берём Miraheze.
-
-## 4. Класс, атрибут, редкость, умения — Game8
+## 2. Характеристики и способности — Game8, страница персонажа
 
 - Список: https://game8.co/games/Chaos-Zero-Nightmare/archives/560158
-- Страница персонажа: `archives/<id>`.
-- Оттуда только: класс, атрибут, редкость, фракция, названия ключевых умений и карт для лорбука.
-- Game8 не источник характера и реплик: там билды и тир-листы.
+- Страница: `https://game8.co/games/Chaos-Zero-Nightmare/archives/<id>`
+- Оттуда: класс, атрибут, редкость, статы, названия и эффекты карт, Potential, Manifest Ego, сейю.
+- Идёт в: лорбук про бой и умения, `profile`.
+- Не брать отсюда: характер и реплики (там билды и тир-листы).
+- Запасной по умениям: японская вики https://nightmare.aosns.com/
 
-## Ещё живые сайты (второй круг, если первых двух не хватило)
+## 3. Виды, фракции, категории — Lore Archive и список фракций
 
-- Japanese wiki: https://nightmare.aosns.com/ — активна (правки декабрь 2026), есть список персонажей и разборы карт.
-- GameWith: https://gamewith.net/chaoszeronightmare — активна, гайды и список персонажей.
-- czn.gg: https://czn.gg/ — 40 бойцов, 1822 карты.
-- gamevika: https://gamevika.com/en/czn — база из файлов игры, есть Voice Actors.
-- chaoszeronightmare.net — сборник гайдов с датами.
+- Miraheze, архив лора: https://czn.miraheze.org/wiki/Lore_Archive — страницы фракций: Xera Empire, The Holy Crusaders, Terrascion, Ironrain, Peltion, Sileyma, Wanderer, SS Nightmare, Arkhianon.
+- Game8, список фракций: https://game8.co/games/Chaos-Zero-Nightmare/archives/561426
+- Оттуда: что такое фракция, кто в неё входит, какие бывают виды (Xerans, Critias и т.д.).
+- Идёт в: лорбук про мир и фракцию персонажа, `tags`.
+- Раса и фракция самого персонажа — из раздела 1 или 2, здесь только общее описание.
 
-## Что не подошло
+## 4. История мира — Lore Archive и Story Explained
 
-- Fandom по CZN нет: chaos-zero-nightmare.fandom.com отдаёт «This wiki does not exist». На gachagames.fandom.com есть только список арт-картинок без лора.
+- Miraheze, архив лора: https://czn.miraheze.org/wiki/Lore_Archive — планеты, события, хронология (например Earth, Speitz, Elvera).
+- Game8, сюжет: https://game8.co/games/Chaos-Zero-Nightmare/archives/562656 — есть часть без спойлеров и часть со спойлерами.
+- Пересказ без спойлеров: https://chaoszeronightmare.net/story
+- Оттуда: что такое Хаос, что случилось с Землёй, кто такие Протосы, что такое SS Nightmare.
+- Идёт в: лорбук про мир.
+
+## Что проверено и не подошло
+
+- Fandom по CZN нет: `chaos-zero-nightmare.fandom.com` отдаёт «This wiki does not exist».
 - cznmetadecks и prydwen: только статистика и тир-листы, лора нет.
-- Фотографии и иконки с игровых сайтов не тянуть: Game8 отдаёт 403, старые ссылки мертвы. Аватар — только из `tools/avatars_faces.json`.
+- Фотографии и иконки с игровых сайтов не тянуть: Game8 отдаёт 403. Аватар — только из `tools/avatars_faces.json`.
 
-## Расхождения между источниками
+## Расхождения
 
 - Класс, атрибут, редкость, умения — всегда Game8.
-- Био, подарок, сейю — Miraheze или NamuWiki. Пример: Kayron, подарок — Miraheze даёт Hidden Card, Game8 пишет Void (это его атрибут). Верным считаем Miraheze.
-- Расхождение записывать в отчёт по карточке, не прятать.
+- Био, подарок, сейю — Miraheze или NamuWiki. Пример: Kayron, подарок — Miraheze даёт Hidden Card, Game8 пишет Void (это атрибут). Верным считаем Miraheze.
+- Расхождение записывать в отчёт по карточке.
 
 ## Отчёт по карточке
 
-Для каждого поля указывать URL источника, с которого оно взято: Miraheze или NamuWiki, Game8, TV Tropes если запись есть. Нет URL — поле не заполнено.
+Для каждого поля — URL источника. Нет URL — поле не заполнено.
 
 ## Ритм работы
 
